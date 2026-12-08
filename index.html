@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NoMore LIMITS · English Immersion Programmes</title>
+  <meta name="description" content="Programas de inmersión en inglés en Irlanda, Reino Unido y España para colegios, grupos y familias. Grupos acompañados por Group Leaders desde la salida en España hasta el regreso.">
+  <meta name="theme-color" content="#062C67">
+  <meta property="og:title" content="NoMore LIMITS · English Immersion Programmes">
+  <meta property="og:description" content="El inglés se vive, no solo se aprende. Programas de inmersión en Irlanda, Reino Unido y España.">
+  <meta property="og:image" content="assets/mark.png">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/logo-r1.png">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    // Decide before first paint whether the intro plays, so the page never flashes.
+    // Motion stays gentle for everyone; with "reduce motion" on we only shorten it (see .reduce-motion in CSS).
+    (function () {
+      var q = new URLSearchParams(location.search);
+      var html = document.documentElement;
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) html.classList.add("reduce-motion");
+      var seen = false;
+      try { seen = sessionStorage.getItem("nml-intro") === "1"; } catch (e) {}
+      var play = q.get("intro") === "1" || (!seen && q.get("intro") !== "0");
+      html.classList.add(play ? "has-intro" : "no-intro");
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Saltar al contenido</a>
+
+  <!-- ============ INTRO ============ -->
+  <div class="intro" id="intro" aria-hidden="true">
+    <div class="intro__bg"></div>
+    <div class="intro__stage" id="introStage">
+      <svg class="intro__svg" viewBox="0 0 900 520" preserveAspectRatio="xMidYMid meet">
+        <defs>
+          <mask id="trailMask" maskUnits="userSpaceOnUse" x="-1200" y="-800" width="3000" height="2400">
+            <path id="trailMaskPath" d="M -900 600 C -560 640, -60 250, 170 234 C 300 238, 395 160, 440 48" fill="none" stroke="#fff" stroke-width="14"/>
+          </mask>
+        </defs>
+        <!-- Second curve traces the logo's own swoosh, from under the globe up to the plane. -->
+        <path class="intro__trail" id="introTrail" d="M -900 600 C -560 640, -60 250, 170 234 C 300 238, 395 160, 440 48" mask="url(#trailMask)"/>
+        <g id="introPlane" class="intro__plane">
+          <path d="M0,-70 Q10,-70 10,-50 L10,-14 L66,18 L66,32 L10,14 L10,44 L26,58 L26,68 L0,60 L-26,68 L-26,58 L-10,44 L-10,14 L-66,32 L-66,18 L-10,-14 L-10,-50 Q-10,-70 0,-70Z"/>
+        </g>
+      </svg>
+      <div class="intro__logo" id="introLogo">
+        <img id="introR1" src="assets/logo-r1.png" alt="" width="900" height="268">
+        <img id="introR2" src="assets/logo-r2.png" alt="" width="900" height="117">
+      </div>
+      <img class="intro__tag" id="introTag" src="assets/logo-tag.png" alt="" width="900" height="122">
+    </div>
+    <button class="intro__skip" id="introSkip" type="button" data-i18n="intro.skip">Saltar</button>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <div class="topbar">
+    <p><span class="topbar__wip" data-i18n="topbar.wip">Web en construcción</span><span class="dot dot--green"></span><span data-i18n="topbar.text">Selección de Group Leaders abierta</span>
+      <a href="#group-leaders" data-i18n="topbar.link">Ver detalles</a></p>
+  </div>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a class="header__logo" href="#top" aria-label="NoMore LIMITS">
+        <img id="headerLogo" src="assets/logo-h.png" alt="NoMore LIMITS" width="900" height="385">
+      </a>
+      <nav class="nav" id="nav" aria-label="Principal">
+        <a href="#programas" data-i18n="nav.programs">Programas</a>
+        <a href="#como-funciona" data-i18n="nav.how">Cómo funciona</a>
+        <a href="#group-leaders" data-i18n="nav.leaders">Group Leaders</a>
+        <a href="#preguntas" data-i18n="nav.faq">Preguntas</a>
+        <a class="nav__cta-mobile btn btn--primary" href="#contacto" data-i18n="cta.info">Contactar</a>
+      </nav>
+      <div class="header__actions">
+        <div class="lang" role="group" aria-label="Idioma / Language">
+          <button type="button" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn btn--primary btn--sm header__cta" href="#contacto" data-i18n="cta.info">Contactar</a>
+        <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" data-i18n-attr="aria-label:nav.menu" aria-label="Menú">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow hero-in" style="--d:0" data-i18n="hero.eyebrow">English Immersion Programmes · Irlanda · Reino Unido · España</p>
+          <h1 class="hero__title js-split" data-i18n="hero.title">El inglés <em>se vive,</em> no solo se aprende.</h1>
+          <p class="hero__lead hero-in" style="--d:5" data-i18n="hero.lead">Programas de inmersión en inglés para colegios, grupos y familias. Viajamos en grupo, con acompañamiento desde la salida en España hasta el regreso.</p>
+          <div class="hero__ctas hero-in" style="--d:6">
+            <a class="btn btn--primary" href="#programas" data-i18n="cta.programs">Ver programas</a>
+            <a class="btn btn--ghost" href="#contacto" data-i18n="cta.info">Contactar</a>
+          </div>
+          <ul class="hero__trust hero-in" style="--d:7">
+            <li data-i18n="hero.trust1">Grupos acompañados por Group Leaders</li>
+            <li data-i18n="hero.trust2">Protocolos de seguridad para menores</li>
+            <li data-i18n="hero.trust3">Vuelos, alojamiento y traslados coordinados</li>
+          </ul>
+        </div>
+        <figure class="hero__map hero-in" style="--d:3" aria-label="Rutas desde España a Irlanda y Reino Unido" data-i18n-attr="aria-label:map.aria">
+          <svg id="map" role="img"></svg>
+          <figcaption class="map__legend">
+            <span><i class="dot dot--navy"></i><span data-i18n="map.from">Salida en grupo desde España</span></span>
+            <span><i class="dot dot--teal"></i><span data-i18n="map.to">Destinos de inmersión</span></span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ AUDIENCE ============ -->
+    <section class="section section--tight" id="para-quien" aria-labelledby="aud-title">
+      <div class="container">
+        <h2 class="visually-hidden" id="aud-title" data-i18n="aud.title">¿Para quién es?</h2>
+        <div class="audience">
+          <article class="aud-card glow reveal">
+            <p class="eyebrow" data-i18n="aud.fam.eyebrow">Familias y participantes</p>
+            <h3 data-i18n="aud.fam.title">Su próxima aventura, en buenas manos</h3>
+            <p data-i18n="aud.fam.text">Tu hijo o hija se incorpora a un grupo organizado por nosotros, con seguimiento durante todo el programa. Cuéntanos su edad, el destino y las fechas, y te enviamos la ficha con alojamiento, actividades y precio.</p>
+            <a class="link-arrow" href="#contacto" data-i18n="aud.fam.cta">Consultar para mi hijo/a</a>
+          </article>
+          <article class="aud-card aud-card--school glow reveal" style="--d:1">
+            <p class="eyebrow" data-i18n="aud.sch.eyebrow">Colegios y centros educativos</p>
+            <h3 data-i18n="aud.sch.title">Más allá del aula</h3>
+            <p data-i18n="aud.sch.text">Diseñamos viajes de inmersión para colegios, institutos y academias, desde una salida puntual hasta un programa recurrente. Adaptamos el itinerario a la edad, el calendario y los objetivos del centro.</p>
+            <a class="link-arrow" href="#contacto" data-i18n="aud.sch.cta">Hablar con el equipo</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="quienes-somos" aria-labelledby="about-title">
+      <div class="container about">
+        <div class="about__head">
+          <p class="eyebrow reveal" data-i18n="about.eyebrow">Quiénes somos</p>
+          <h2 class="h2 reveal" id="about-title" data-i18n="about.title">Nos ocupamos de todo para que solo tengan que vivir el inglés.</h2>
+          <p class="lead reveal" data-i18n="about.text">Diseñamos y coordinamos estancias educativas en Irlanda y Reino Unido para que el alumnado use el idioma de forma real, segura y organizada. Damos tranquilidad a colegios, familias y equipos acompañantes.</p>
+        </div>
+        <ol class="pillars">
+          <li class="pillar reveal">
+            <span class="pillar__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></span>
+            <h3 data-i18n="about.p1.title">Seguridad y supervisión constante</h3>
+            <p data-i18n="about.p1.text">Protocolos definidos en aeropuertos, traslados, alojamientos y actividades, con especial atención al bienestar de los menores.</p>
+          </li>
+          <li class="pillar reveal" style="--d:1">
+            <span class="pillar__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h11a2 2 0 012 2v6a2 2 0 01-2 2H9l-4 3v-3H4a2 2 0 01-2-2V7a2 2 0 012-2z"/><path d="M19 9h1a2 2 0 012 2v5a2 2 0 01-2 2h-1v3l-4-3h-3"/></svg></span>
+            <h3 data-i18n="about.p2.title">Inmersión lingüística real</h3>
+            <p data-i18n="about.p2.text">Programas dinámicos que combinan aprendizaje, cultura local y convivencia en destino. El inglés se usa cada día.</p>
+          </li>
+          <li class="pillar reveal" style="--d:2">
+            <span class="pillar__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2.5 19h19"/><path d="M3.5 13.5l3 1.2 4.6-1.9L7.6 7.4l1.8-.7 6.2 4.6 3.6-1.5c1-.4 2 .1 2.2.9.2.7-.3 1.5-1.1 1.8L8 17.2 3.5 13.5z"/></svg></span>
+            <h3 data-i18n="about.p3.title">Gestión logística integral</h3>
+            <p data-i18n="about.p3.text">Coordinamos vuelos de grupo, alojamiento, manutención y transporte local, con seguimiento en todo momento.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ PROGRAMS ============ -->
+    <section class="section section--sky" id="programas" aria-labelledby="prog-title">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow reveal" data-i18n="prog.eyebrow">Programas</p>
+          <h2 class="h2 reveal" id="prog-title" data-i18n="prog.title">Encuentra tu programa</h2>
+        </div>
+        <div class="programs">
+          <article class="prog glow reveal" id="prog-ie">
+            <p class="prog__place"><i class="dot dot--teal"></i><span data-i18n="place.ie">Irlanda</span></p>
+            <h3 data-i18n="prog.ie.title">Estancias cortas de inmersión</h3>
+            <p class="prog__meta" data-i18n="prog.ie.meta">7 días · 10 días · 2 semanas</p>
+            <p data-i18n="prog.ie.text">Inglés y descubrimiento cultural en un entorno seguro y acogedor, con nuestro equipo en destino.</p>
+          </article>
+          <article class="prog glow reveal" id="prog-uk" style="--d:1">
+            <p class="prog__place"><i class="dot dot--teal"></i><span data-i18n="place.uk">Reino Unido</span></p>
+            <h3 data-i18n="prog.uk.title">Estancias cortas de inmersión</h3>
+            <p class="prog__meta" data-i18n="prog.uk.meta">7 días · 2 semanas</p>
+            <p data-i18n="prog.uk.text">Practica inglés en situaciones cotidianas y descubre la cultura británica.</p>
+          </article>
+          <article class="prog glow reveal" id="prog-term" style="--d:2">
+            <p class="prog__place"><i class="dot dot--teal"></i><span data-i18n="place.ieuk">Irlanda y Reino Unido</span></p>
+            <h3 data-i18n="prog.term.title">Trimestre escolar</h3>
+            <p class="prog__meta" data-i18n="prog.term.meta">Un trimestre en un centro local</p>
+            <p data-i18n="prog.term.text">Estudia con alumnos del país y vive otra forma de estudiar y convivir.</p>
+          </article>
+          <article class="prog glow reveal" id="prog-year">
+            <p class="prog__place"><i class="dot dot--teal"></i><span data-i18n="place.ieuk">Irlanda y Reino Unido</span></p>
+            <h3 data-i18n="prog.year.title">Curso completo</h3>
+            <p class="prog__meta" data-i18n="prog.year.meta">Un año académico</p>
+            <p data-i18n="prog.year.text">Intégrate en la vida del centro, gana autonomía y haz del inglés parte de tu día a día.</p>
+          </article>
+          <article class="prog glow reveal" id="prog-school" style="--d:1">
+            <p class="prog__place"><i class="dot dot--navy"></i><span data-i18n="place.schools">Para colegios</span></p>
+            <h3 data-i18n="prog.school.title">Viajes para colegios</h3>
+            <p class="prog__meta" data-i18n="prog.school.meta">A medida de vuestro grupo</p>
+            <p data-i18n="prog.school.text">Salidas en grupo desde España con propuesta, presupuesto y servicios incluidos.</p>
+          </article>
+          <article class="prog prog--soon glow reveal" id="prog-es" style="--d:2">
+            <p class="prog__place"><i class="dot dot--green"></i><span data-i18n="place.es">España</span><span class="badge" data-i18n="prog.soon">En preparación</span></p>
+            <h3 data-i18n="prog.es.title">Inglés sin salir de España</h3>
+            <p class="prog__meta" data-i18n="prog.es.meta">Excursiones e inmersión</p>
+            <p data-i18n="prog.es.text">Salidas de un día con actividades guiadas en inglés y estancias de inmersión con retos en equipo.</p>
+          </article>
+          <article class="prog prog--soon glow reveal" id="prog-cam">
+            <p class="prog__place"><i class="dot dot--green"></i><span data-i18n="place.cambridge">Cambridge</span><span class="badge" data-i18n="prog.soon">En preparación</span></p>
+            <h3 data-i18n="prog.cam.title">Clases y certificaciones</h3>
+            <p class="prog__meta" data-i18n="prog.cam.meta">Según tu nivel</p>
+            <p data-i18n="prog.cam.text">Clases de inglés y preparación de exámenes oficiales como Cambridge.</p>
+          </article>
+          <aside class="prog prog--cta glow glow--dark reveal" style="--d:1">
+            <h3 data-i18n="prog.cta.title">¿No sabes cuál elegir?</h3>
+            <p data-i18n="prog.cta.text">Cuéntanos la edad, el destino y las fechas. Te orientamos sin compromiso.</p>
+            <a class="btn btn--light" href="#contacto" data-i18n="cta.talk">Hablar con el equipo</a>
+          </aside>
+        </div>
+        <p class="note reveal" data-i18n="prog.note">Duraciones orientativas. Las localidades, fechas y actividades dependen de cada edición. Los precios varían según el programa: te enviamos una propuesta a medida.</p>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="section" id="como-funciona" aria-labelledby="how-title">
+      <div class="container how">
+        <div class="how__head">
+          <p class="eyebrow reveal" data-i18n="how.eyebrow">Cómo funciona</p>
+          <h2 class="h2 reveal" id="how-title" data-i18n="how.title">Del primer mensaje al regreso a casa.</h2>
+          <p class="lead reveal" data-i18n="how.text">Nos reunimos en el aeropuerto de salida en España. Desde ahí, los Group Leaders acompañan al grupo en el viaje de ida, la estancia y la vuelta.</p>
+        </div>
+        <ol class="steps" id="steps">
+          <li class="steps__rail" aria-hidden="true"><span class="steps__fill" id="stepsFill"></span>
+            <svg class="steps__plane" id="stepsPlane" viewBox="-70 -70 140 140"><path d="M0,-70 Q10,-70 10,-50 L10,-14 L66,18 L66,32 L10,14 L10,44 L26,58 L26,68 L0,60 L-26,68 L-26,58 L-10,44 L-10,14 L-66,32 L-66,18 L-10,-14 L-10,-50 Q-10,-70 0,-70Z"/></svg>
+          </li>
+          <li class="step reveal"><span class="step__n">1</span><div><h3 data-i18n="how.s1.t">Nos cuentas qué buscas</h3><p data-i18n="how.s1.d">Edad, destino, fechas y si venís como familia o como colegio.</p></div></li>
+          <li class="step reveal"><span class="step__n">2</span><div><h3 data-i18n="how.s2.t">Elegimos el programa</h3><p data-i18n="how.s2.d">Te enviamos la ficha o una propuesta con lo que incluye.</p></div></li>
+          <li class="step reveal"><span class="step__n">3</span><div><h3 data-i18n="how.s3.t">Inscripción y documentación</h3><p data-i18n="how.s3.d">Reservas la plaza y te guiamos con los papeles del viaje.</p></div></li>
+          <li class="step reveal"><span class="step__n">4</span><div><h3 data-i18n="how.s4.t">Preparación</h3><p data-i18n="how.s4.d">Antes de salir recibes toda la información del programa.</p></div></li>
+          <li class="step reveal"><span class="step__n">5</span><div><h3 data-i18n="how.s5.t">Viaje acompañado</h3><p data-i18n="how.s5.d">Salida en grupo desde España con los Group Leaders.</p></div></li>
+          <li class="step reveal"><span class="step__n">6</span><div><h3 data-i18n="how.s6.t">Seguimiento y regreso</h3><p data-i18n="how.s6.d">Las familias tienen un canal directo durante todo el programa.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ GROUP LEADERS ============ -->
+    <section class="section section--navy" id="group-leaders" aria-labelledby="gl-title">
+      <div class="container gl">
+        <div class="gl__copy">
+          <p class="eyebrow eyebrow--light reveal" data-i18n="gl.eyebrow">Trabaja con nosotros · Group Leaders</p>
+          <h2 class="h2 reveal" id="gl-title" data-i18n="gl.title">Go further. Together.</h2>
+          <p class="lead reveal" data-i18n="gl.text">¿Tienes buen nivel de inglés, vocación educativa y capacidad para organizar y liderar grupos de jóvenes? Buscamos Group Leaders para acompañar a nuestros grupos escolares en Irlanda y Reino Unido.</p>
+          <ul class="gl__list">
+            <li class="reveal"><h3 data-i18n="gl.f1.t">Formación estructurada</h3><p data-i18n="gl.f1.d">Formación teórica online y práctica supervisada en destino: protocolos de seguridad, aeropuertos, alojamientos y resolución de incidencias.</p></li>
+            <li class="reveal" style="--d:1"><h3 data-i18n="gl.f2.t">Condiciones transparentes</h3><p data-i18n="gl.f2.d">Proceso de selección claro, acuerdo formativo por escrito y contrato laboral con alta en la Seguridad Social durante los cursos.</p></li>
+          </ul>
+        </div>
+        <aside class="gl__card glow glow--dark reveal" style="--d:1">
+          <h3 data-i18n="gl.card.t">¿Quieres formar parte de la bolsa de Group Leaders?</h3>
+          <p data-i18n="gl.card.d">Rellena el formulario de inscripción. Lo revisamos y te escribimos para la entrevista.</p>
+          <a class="btn btn--green" id="glApply" href="https://docs.google.com/forms/d/e/1FAIpQLSeph73UBQKLvDNhU95j0YoMAvCHswEzhnhDb6mKZEcBkbo5Ww/viewform" target="_blank" rel="noopener" data-i18n="gl.card.cta">Rellenar el formulario</a>
+          <p class="gl__card-note" data-i18n="gl.card.note">Se abre un formulario de Google en otra pestaña.</p>
+          <a class="gl__card-faq" href="preguntas.html#group-leaders" data-i18n="gl.card.faq">¿Dudas? Lee las preguntas frecuentes de Group Leaders →</a>
+        </aside>
+      </div>
+
+      <div class="container gl-path">
+        <div class="gl-path__head">
+          <p class="eyebrow eyebrow--light reveal" data-i18n="gl.p.eyebrow">Si superas la entrevista</p>
+          <h3 class="gl-path__title reveal" data-i18n="gl.p.title">Así es tu formación</h3>
+        </div>
+
+        <div class="gl-path__grid">
+          <article class="gl-stage reveal">
+            <span class="gl-num">1</span>
+            <h4 data-i18n="gl.p.s1.t">Formación teórica</h4>
+            <p data-i18n="gl.p.s1.d">Una sesión obligatoria de 2 a 3 horas, online o presencial. Conocerás el puesto, los protocolos de seguridad y la gestión de incidencias.</p>
+          </article>
+          <article class="gl-stage reveal" style="--d:1">
+            <span class="gl-num gl-num--green">2</span>
+            <h4 data-i18n="gl.p.s2.t">Formación práctica en destino</h4>
+            <p data-i18n="gl.p.s2.d">Una estancia de 3 o 4 días. Aprenderás con el equipo a gestionar aeropuertos, seguridad de menores, alojamientos e incidencias.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="preguntas" aria-labelledby="faq-title">
+      <div class="container faq">
+        <div class="faq__head">
+          <p class="eyebrow reveal" data-i18n="faq.eyebrow">Preguntas frecuentes</p>
+          <h2 class="h2 reveal" id="faq-title" data-i18n="faq.title">Lo que más nos preguntan las familias.</h2>
+        </div>
+        <div class="faq__list">
+          <details class="reveal"><summary data-i18n="faq.q1">¿Puedo apuntarme sin ir con un colegio?</summary><p data-i18n="faq.a1">Sí. En los programas individuales el participante se une a un grupo organizado por NoMore LIMITS, con seguimiento durante todo el programa.</p></details>
+          <details class="reveal"><summary data-i18n="faq.q2">¿Quién acompaña a los alumnos?</summary><p data-i18n="faq.a2">Group Leaders formados por nosotros. Viajan con el grupo desde el aeropuerto de salida en España, le acompañan en destino y vuelven con él.</p></details>
+          <details class="reveal"><summary data-i18n="faq.q3">¿Cuánto cuesta un programa?</summary><p data-i18n="faq.a3">Depende del destino, las fechas, la duración, el número de participantes y los servicios incluidos. Por eso no publicamos precios cerrados: te enviamos la ficha o una propuesta personalizada.</p></details>
+          <details class="reveal"><summary data-i18n="faq.q4">¿Cuánto duran los programas?</summary><p data-i18n="faq.a4">Hay estancias cortas de 7 días, 10 días o 2 semanas, un trimestre escolar o un curso completo. Las duraciones exactas dependen de cada edición.</p></details>
+          <div class="faq__more reveal">
+            <a class="btn btn--primary" href="preguntas.html" data-i18n="faq.all">Ver todas las preguntas</a>
+            <a class="btn btn--ghost" href="preguntas.html#group-leaders" data-i18n="faq.gl">Preguntas de Group Leaders</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section section--sky" id="contacto" aria-labelledby="contact-title">
+      <div class="container contact">
+        <div class="contact__copy">
+          <p class="eyebrow reveal" data-i18n="contact.eyebrow">Contacto</p>
+          <h2 class="h2 reveal" id="contact-title" data-i18n="contact.title">Hablemos de tu viaje.</h2>
+          <p class="lead reveal" data-i18n="contact.text">¿Tenéis un destino en mente? Escribidnos y os respondemos lo antes posible.</p>
+        </div>
+        <div class="contact-card glow reveal" style="--d:1">
+          <dl class="contact-list">
+            <div><dt>Email</dt><dd><a href="mailto:info@nomorelimitsgo.com">info@nomorelimitsgo.com</a></dd></div>
+            <div><dt data-i18n="contact.hours">Horario</dt><dd data-i18n="contact.hours.v">Lunes a viernes, 9:30–14:00 y 16:00–19:00<br>Sábados, 10:00–13:00</dd></div>
+          </dl>
+          <a class="btn btn--primary" href="mailto:info@nomorelimitsgo.com" data-i18n="contact.cta">Escribir un email</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#top" class="footer__logo" aria-label="NoMore LIMITS">
+          <img src="assets/logo-h.png" alt="NoMore LIMITS" width="900" height="385" loading="lazy">
+        </a>
+        <p class="footer__claim" data-i18n="footer.claim">El inglés se vive, no solo se aprende.</p>
+        <p data-i18n="footer.about">Programas de inmersión en inglés en Irlanda, Reino Unido y España para colegios, grupos y familias.</p>
+        <a class="btn btn--primary btn--sm footer__cta" href="#contacto" data-i18n="cta.info">Contactar</a>
+      </div>
+
+      <nav class="footer__col" aria-labelledby="f-prog">
+        <h3 id="f-prog" data-i18n="footer.h.programs">Programas</h3>
+        <ul>
+          <li><a href="#prog-ie" data-i18n="footer.l.ie">Irlanda</a></li>
+          <li><a href="#prog-uk" data-i18n="footer.l.uk">Reino Unido</a></li>
+          <li><a href="#prog-term" data-i18n="prog.term.title">Trimestre escolar</a></li>
+          <li><a href="#prog-year" data-i18n="prog.year.title">Curso completo</a></li>
+          <li><a href="#prog-school" data-i18n="prog.school.title">Viajes para colegios</a></li>
+          <li><a href="#prog-es" data-i18n="footer.l.es">Inglés en España</a></li>
+          <li><a href="#prog-cam" data-i18n="footer.l.cam">Clases y Cambridge</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__col" aria-labelledby="f-company">
+        <h3 id="f-company">NoMore LIMITS</h3>
+        <ul>
+          <li><a href="#quienes-somos" data-i18n="about.eyebrow">Quiénes somos</a></li>
+          <li><a href="#para-quien" data-i18n="footer.l.families">Para familias</a></li>
+          <li><a href="#para-quien" data-i18n="footer.l.schools">Para colegios</a></li>
+          <li><a href="#como-funciona" data-i18n="nav.how">Cómo funciona</a></li>
+          <li><a href="#group-leaders" data-i18n="footer.l.work">Trabaja con nosotros</a></li>
+          <li><a href="preguntas.html" data-i18n="faq.eyebrow">Preguntas frecuentes</a></li>
+          <li><a href="#contacto" data-i18n="contact.eyebrow">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__col">
+        <h3 data-i18n="contact.eyebrow">Contacto</h3>
+        <ul>
+          <li><a href="mailto:info@nomorelimitsgo.com">info@nomorelimitsgo.com</a></li>
+          <li class="muted" data-i18n="footer.hours">L–V 9:30–14:00 y 16:00–19:00 · S 10:00–13:00</li>
+          <li class="muted" data-i18n="footer.ops">Operativa y coordinación: Valencia, España</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <div>
+        <p>© <span id="year">2026</span> NoMore LIMITS · <span data-i18n="footer.rights">Todos los derechos reservados.</span></p>
+        <p class="footer__company" data-i18n="footer.company">Gestión educativa: Anfair Alianza Educativa, S.L. (en constitución) · División de Programas Internacionales</p>
+        <p class="footer__company" data-i18n="footer.status">Web corporativa completa en actualización · Operativa académica y selección de equipos activa</p>
+      </div>
+      <nav class="footer__legal" aria-label="Legal">
+        <button type="button" data-legal="legal-notice" data-i18n="footer.notice">Aviso legal</button>
+        <button type="button" data-legal="legal-privacy" data-i18n="footer.privacy">Privacidad</button>
+        <button type="button" data-legal="legal-cookies" data-i18n="footer.cookies">Cookies</button>
+        <a href="#top" data-i18n="footer.top">Volver arriba ↑</a>
+      </nav>
+    </div>
+  </footer>
+
+  <dialog class="legal" id="legal" aria-labelledby="legal-title">
+    <h2 id="legal-title" data-i18n="legal.title">Información legal</h2>
+    <p class="legal__note" data-i18n="legal.note">Textos provisionales: se completarán con los datos registrales cuando finalice la constitución de la sociedad.</p>
+    <section id="legal-notice">
+      <h3 data-i18n="footer.notice">Aviso legal</h3>
+      <p data-i18n="legal.p1">Titular: Anfair Alianza Educativa, S.L. (en constitución), con el nombre comercial NoMore LIMITS · English Immersion Programmes. Los datos registrales (CIF y Registro Mercantil) se publicarán cuando finalice la constitución.</p>
+    </section>
+    <section id="legal-privacy">
+      <h3 data-i18n="footer.privacy">Privacidad</h3>
+      <p data-i18n="legal.p3">Esta web no recoge ni guarda datos personales. Para cualquier consulta o para ejercer tus derechos de protección de datos, escribe a info@nomorelimitsgo.com.</p>
+    </section>
+    <section id="legal-cookies">
+      <h3 data-i18n="footer.cookies">Cookies</h3>
+      <p data-i18n="legal.p2">Esta web no usa cookies propias ni de análisis. Los textos usan la tipografía Montserrat de Google Fonts.</p>
+    </section>
+    <form method="dialog"><button class="btn btn--primary" data-i18n="legal.close">Cerrar</button></form>
+  </dialog>
+
+  <script src="i18n.js"></script>
+  <script src="map.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>

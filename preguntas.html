@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Preguntas frecuentes · NoMore LIMITS</title>
+  <meta name="description" content="Respuestas para familias, colegios y Group Leaders de NoMore LIMITS: programas, formación, viajes, depósito, devoluciones y contratación.">
+  <meta name="theme-color" content="#062C67">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("reduce-motion");
+    document.documentElement.classList.add("no-intro");
+  </script>
+</head>
+<body class="page-faq">
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Saltar al contenido</a>
+
+  <div class="topbar">
+    <p><span class="topbar__wip" data-i18n="topbar.wip">Web en construcción</span><span class="dot dot--green"></span><span data-i18n="topbar.text">Selección de Group Leaders abierta</span>
+      <a href="index.html#group-leaders" data-i18n="topbar.link">Ver detalles</a></p>
+  </div>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a class="header__logo" href="index.html" aria-label="NoMore LIMITS">
+        <img id="headerLogo" src="assets/logo-h.png" alt="NoMore LIMITS" width="900" height="385">
+      </a>
+      <nav class="nav" id="nav" aria-label="Principal">
+        <a href="index.html#programas" data-i18n="nav.programs">Programas</a>
+        <a href="index.html#como-funciona" data-i18n="nav.how">Cómo funciona</a>
+        <a href="index.html#group-leaders" data-i18n="nav.leaders">Group Leaders</a>
+        <a href="preguntas.html" class="is-active" aria-current="page" data-i18n="nav.faq">Preguntas</a>
+        <a class="nav__cta-mobile btn btn--primary" href="index.html#contacto" data-i18n="cta.info">Contactar</a>
+      </nav>
+      <div class="header__actions">
+        <div class="lang" role="group" aria-label="Idioma / Language">
+          <button type="button" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="btn btn--primary btn--sm header__cta" href="index.html#contacto" data-i18n="cta.info">Contactar</a>
+        <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" data-i18n-attr="aria-label:nav.menu" aria-label="Menú">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="faqp-hero" id="top">
+      <div class="container">
+        <a class="faqp-back" href="index.html" data-i18n="faqp.back">← Volver a la web</a>
+        <p class="eyebrow" data-i18n="faq.eyebrow">Preguntas frecuentes</p>
+        <h1 class="faqp-title" data-i18n="faqp.title">¿En qué podemos ayudarte?</h1>
+        <p class="lead" data-i18n="faqp.lead">Respuestas para familias, colegios y Group Leaders. Escribe una palabra o elige un tema.</p>
+
+        <div class="faqp-tools">
+          <label class="faqp-search">
+            <span class="sr-only" data-i18n="faqp.search.label">Buscar en las preguntas</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input id="faqSearch" type="search" autocomplete="off" placeholder="Busca: depósito, vuelo, seguro, precio…" data-i18n-attr="placeholder:faqp.search.ph">
+          </label>
+          <div class="faqp-chips" role="group" aria-label="Temas" data-i18n-attr="aria-label:faqp.topics">
+            <button type="button" class="chip" data-filter="all" aria-pressed="true" data-i18n="faqp.all">Todas</button>
+            <button type="button" class="chip" data-filter="families" aria-pressed="false" data-i18n="faqp.cat.families">Familias y colegios</button>
+            <button type="button" class="chip" data-filter="leaders" aria-pressed="false" data-i18n="nav.leaders">Group Leaders</button>
+          </div>
+          <p class="faqp-count" id="faqCount" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faqp-body">
+      <div class="container faqp-layout">
+        <div class="faqp-list" id="faqList">
+
+          <div class="faqp-group" id="familias" data-cat="families">
+            <h2 data-i18n="faqp.cat.families">Familias y colegios</h2>
+            <div class="faq__list">
+              <details><summary data-i18n="faq.q1">¿Puedo apuntarme sin ir con un colegio?</summary><p data-i18n="faq.a1">Sí. En los programas individuales el participante se une a un grupo organizado por NoMore LIMITS, con seguimiento durante todo el programa.</p></details>
+              <details><summary data-i18n="faq.q2">¿Quién acompaña a los alumnos?</summary><p data-i18n="faq.a2">Group Leaders formados por nosotros. Viajan con el grupo desde el aeropuerto de salida en España, le acompañan en destino y vuelven con él.</p></details>
+              <details><summary data-i18n="faq.q3">¿Cuánto cuesta un programa?</summary><p data-i18n="faq.a3">Depende del destino, las fechas, la duración, el número de participantes y los servicios incluidos. Por eso no publicamos precios cerrados: te enviamos la ficha o una propuesta personalizada.</p></details>
+              <details><summary data-i18n="faq.q4">¿Cuánto duran los programas?</summary><p data-i18n="faq.a4">Hay estancias cortas de 7 días, 10 días o 2 semanas, un trimestre escolar o un curso completo. Las duraciones exactas dependen de cada edición.</p></details>
+              <details><summary data-i18n="faq.q5">¿Qué incluye la organización?</summary><p data-i18n="faq.a5">Coordinamos vuelos de grupo, alojamiento, manutención, transporte local y actividades. Lo que incluye cada programa aparece detallado en su ficha.</p></details>
+              <details><summary data-i18n="faq.q6">¿Cómo contacta la familia durante el viaje?</summary><p data-i18n="faq.a6">Durante el programa, las familias tienen un canal específico para cualquier incidencia urgente.</p></details>
+            </div>
+          </div>
+
+          <div class="faqp-group" id="group-leaders" data-cat="leaders">
+            <h2 data-i18n="faqp.cat.start">Group Leaders · Primeros pasos y formación</h2>
+            <div class="faq__list">
+              <details><summary data-i18n="glf.1.q">¿Indicar mi disponibilidad confirma mi plaza?</summary><p data-i18n="glf.1.a">No. La asignación se confirma por escrito e indica destino, fechas, duración y punto de encuentro.</p></details>
+              <details><summary data-i18n="glf.2.q">¿Dónde consultaré mi documentación?</summary><p data-i18n="glf.2.a">En tu carpeta privada de Google Drive. Ahí tendrás la información y los documentos de tu viaje.</p></details>
+              <details><summary data-i18n="glf.3.q">¿En qué consiste la formación teórica?</summary><p data-i18n="glf.3.a">Es una sesión obligatoria de 2 a 3 horas, online o presencial. La fecha, la modalidad y el horario se confirman por escrito.</p></details>
+              <details><summary data-i18n="glf.4.q">¿En qué consiste la formación práctica?</summary><p data-i18n="glf.4.a">Es una estancia de 3 o 4 días para conocer instalaciones, alojamientos, transportes, el funcionamiento y los protocolos, observando con supervisión.</p></details>
+              <details><summary data-i18n="glf.5.q">¿Voy a trabajar durante la formación?</summary><p data-i18n="glf.5.a">No. No te quedarás a cargo de menores por tu cuenta, no sustituirás a personal contratado ni harás las tareas propias de un curso de inmersión.</p></details>
+              <details><summary data-i18n="glf.6.q">¿Hay gratificación en la primera formación?</summary><p data-i18n="glf.6.a">No hay gratificación diaria en la teoría ni en la primera práctica. Al completar la primera práctica te devolvemos el depósito entero.</p></details>
+              <details><summary data-i18n="glf.7.q">¿Qué gastos están incluidos?</summary><p data-i18n="glf.7.a">Alojamiento, comidas, transporte local y actividades formativas. Solo quedan fuera tus gastos personales voluntarios.</p></details>
+              <details><summary data-i18n="glf.8.q">¿Por qué se piden 100 €?</summary><p data-i18n="glf.8.a">Es un depósito de compromiso para confirmar tu plaza y gestionar el vuelo de ida y vuelta. No es una tasa de la aerolínea.</p></details>
+            </div>
+
+            <h2 data-i18n="faqp.cat.travel">Group Leaders · Viaje y coberturas</h2>
+            <div class="faq__list">
+              <details><summary data-i18n="glf.9.q">¿Quién paga el vuelo?</summary><p data-i18n="glf.9.a">NoMore LIMITS paga el vuelo de ida y vuelta. No pedimos nada más aparte del depósito, que se devuelve al completar la formación.</p></details>
+              <details><summary data-i18n="glf.10.q">¿Qué es un billete de grupo?</summary><p data-i18n="glf.10.a">Una reserva conjunta (Group Booking) con un número de plazas. Los nombres se comunican después, según las condiciones de la aerolínea.</p></details>
+              <details><summary data-i18n="glf.11.q">¿Cuándo recibiré mi billete?</summary><p data-i18n="glf.11.a">Los billetes con tu nombre se emiten al cerrar el grupo, según los plazos de la reserva. Las tarjetas de embarque las gestionan los coordinadores.</p></details>
+              <details><summary data-i18n="glf.12.q">¿Qué cubre el seguro de responsabilidad civil?</summary><p data-i18n="glf.12.a">Los daños a otras personas que cubra la póliza, dentro de sus límites y condiciones. Pídenos la información de la cobertura antes de viajar.</p></details>
+              <details><summary data-i18n="glf.13.q">¿Qué cobertura sanitaria tengo?</summary><p data-i18n="glf.13.a">Debes llevar la Tarjeta Sanitaria Europea en vigor. Te da acceso a la asistencia pública necesaria en destino, según las condiciones de cada país.</p></details>
+              <details><summary data-i18n="glf.14.q">¿Está cubierta la repatriación?</summary><p data-i18n="glf.14.a">La Tarjeta Sanitaria Europea no cubre por sí sola la repatriación ni toda la asistencia privada. La cobertura extra y los gastos no cubiertos se confirman antes del viaje.</p></details>
+              <details><summary data-i18n="glf.15.q">¿Qué hago si no puedo ir?</summary><p data-i18n="glf.15.a">Avisa a leaders@nomorelimitsgo.com lo antes posible y, si puedes, con al menos 48 horas de antelación.</p></details>
+              <details><summary data-i18n="glf.16.q">¿Y si la organización cambia el viaje?</summary><p data-i18n="glf.16.a">Si cambiamos mucho las fechas o el destino de la primera formación y no puedes ir, puedes pasar tu plaza a otra fecha o pedir la devolución entera del depósito.</p></details>
+            </div>
+
+            <h2 data-i18n="faqp.cat.refunds">Group Leaders · Cambios, devoluciones y evaluación</h2>
+            <div class="faq__list">
+              <details><summary data-i18n="glf.17.q">¿Y si renuncio antes de que se emita el billete?</summary><p data-i18n="glf.17.a">Te devolvemos los 100 € enteros en un máximo de 15 días laborables.</p></details>
+              <details><summary data-i18n="glf.18.q">¿Y si renuncio después de que se emita?</summary><p data-i18n="glf.18.a">Si renuncias sin una causa justificada, pierdes el depósito de 100 €. No te pedimos el resto del billete que ha pagado la organización.</p></details>
+              <details><summary data-i18n="glf.19.q">¿Y si dejo la formación a medias?</summary><p data-i18n="glf.19.a">Si la dejas antes de terminar sin una causa de fuerza mayor demostrada, no se devuelve el depósito.</p></details>
+              <details><summary data-i18n="glf.20.q">¿Qué pasa si hay una causa de fuerza mayor?</summary><p data-i18n="glf.20.a">Gestionamos con la aerolínea o el proveedor la devolución, el cambio o el bono que haya, y te devolvemos la parte del depósito que se pueda recuperar, sin penalización por nuestra parte.</p></details>
+              <details><summary data-i18n="glf.21.q">¿Qué se considera fuerza mayor?</summary><p data-i18n="glf.21.a">Entre otras: enfermedad grave, hospitalización, fallecimiento o enfermedad grave de los familiares que indica el acuerdo, y restricciones o cancelación del transporte que puedas demostrar.</p></details>
+              <details><summary data-i18n="glf.22.q">¿Recupero los 100 € si no me contratan?</summary><p data-i18n="glf.22.a">Sí. Si completas todos los días previstos, te devolvemos el importe entero, superes o no la evaluación y haya o no contrato después.</p></details>
+              <details><summary data-i18n="glf.23.q">¿Cuándo se devuelve el depósito?</summary><p data-i18n="glf.23.a">Por transferencia bancaria entre los días 1 y 5 del mes siguiente al final de la formación, una vez tengamos tus datos bancarios y los documentos necesarios.</p></details>
+              <details><summary data-i18n="glf.24.q">¿Cómo se evalúa mi participación?</summary><p data-i18n="glf.24.a">Valoramos asistencia, puntualidad, actitud, comunicación, responsabilidad, trabajo en equipo, comprensión de los protocolos y encaje con el puesto.</p></details>
+            </div>
+
+            <h2 data-i18n="faqp.cat.pool">Group Leaders · Bolsa y contratación</h2>
+            <div class="faq__list">
+              <details><summary data-i18n="glf.25.q">¿Superar la formación me garantiza trabajo?</summary><p data-i18n="glf.25.a">No. Superar la formación y entregar la documentación te permite entrar en la bolsa, sin garantía de contrato, continuidad, verano ni un mínimo de cursos.</p></details>
+              <details><summary data-i18n="glf.26.q">¿Puedo no seguir después de la formación?</summary><p data-i18n="glf.26.a">Sí, incorporarte después no es obligatorio. Si completas la formación, te devolvemos el depósito entero, haya o no contrato.</p></details>
+              <details><summary data-i18n="glf.27.q">¿Tengo que repetir la formación en otro país?</summary><p data-i18n="glf.27.a">No, salvo que NoMore LIMITS te lo pida. Normalmente recibirás el dosier del centro y harás una sesión online obligatoria con coordinación.</p></details>
+              <details><summary data-i18n="glf.28.q">¿Y si me piden una segunda formación?</summary><p data-i18n="glf.28.a">Si NoMore LIMITS te la propone o te la pide, no pagarás otro depósito y recibirás 75 € netos por cada día completo.</p></details>
+              <details><summary data-i18n="glf.29.q">¿Qué es un curso de inmersión?</summary><p data-i18n="glf.29.a">Es un viaje de trabajo con menores, distinto de la formación. Te lo asignamos por escrito y tienes que aceptarlo expresamente.</p></details>
+              <details><summary data-i18n="glf.30.q">¿Cuándo tendré contrato y alta en la Seguridad Social?</summary><p data-i18n="glf.30.a">Antes de empezar a trabajar con menores. Si durante la formación hubiera trabajo real, se aplicaría el régimen laboral que corresponda.</p></details>
+              <details><summary data-i18n="glf.31.q">¿Cuánto cobraré como Group Leader?</summary><p data-i18n="glf.31.a">100 € netos por cada día trabajado en un curso de inmersión, según tu contrato y tus nóminas.</p></details>
+              <details><summary data-i18n="glf.32.q">¿Con quién firmaré el contrato?</summary><p data-i18n="glf.32.a">Está previsto que los contratos se firmen con la sociedad limitada (S.L.) cuando esté constituida, si llega a haber incorporación.</p></details>
+            </div>
+
+            <h2 data-i18n="faqp.cat.docs">Group Leaders · Documentación y otras dudas</h2>
+            <div class="faq__list">
+              <details><summary data-i18n="glf.33.q">¿Puedo compartir documentos o fotos?</summary><p data-i18n="glf.33.a">No compartas datos de menores, de familias ni información interna por canales no autorizados. No publiques fotos de menores ni de centros sin permiso por escrito.</p></details>
+              <details><summary data-i18n="glf.34.q">¿Puedo negarme a que usen mi imagen?</summary><p data-i18n="glf.34.a">Sí. El acuerdo tiene una opción para no autorizar que publiquemos tu imagen fuera, con fines informativos o promocionales.</p></details>
+              <details><summary data-i18n="glf.35.q">¿Puedo contactar directamente con los colegios?</summary><p data-i18n="glf.35.a">Las gestiones del programa necesitan autorización. Eso no te impide avisar de una emergencia, proteger a un menor, cumplir la ley o ejercer tus derechos.</p></details>
+              <details><summary data-i18n="glf.36.q">¿Qué hacéis con mis datos?</summary><p data-i18n="glf.36.a">Los usamos para gestionar tu candidatura, la formación, los pagos, la seguridad y la bolsa. Puedes ejercer tus derechos de protección de datos escribiendo al correo de contacto.</p></details>
+              <details><summary data-i18n="glf.37.q">¿Dónde resuelvo dudas o aviso de cambios?</summary><p data-i18n="glf.37.a">En leaders@nomorelimitsgo.com. Confirmaciones, cambios, renuncias y devoluciones se comunican siempre por escrito. El acuerdo se rige por la ley española.</p></details>
+              <details><summary data-i18n="glf.39.q">¿Por qué la web está en construcción?</summary><p data-i18n="glf.39.a">La web está en desarrollo y la sociedad, en constitución. Está previsto empezar las formaciones y los contactos con colegios en enero de 2027.</p></details>
+              <details><summary data-i18n="glf.40.q">¿Puedo pedir una reunión o esperar?</summary><p data-i18n="glf.40.a">Sí. Puedes pedir una reunión presencial, o esperar a que la sociedad y la web estén operativas y consultar entonces la disponibilidad.</p></details>
+            </div>
+          </div>
+
+          <div class="faqp-empty" id="faqEmpty" hidden>
+            <p class="faqp-empty__t" data-i18n="faqp.empty.t">No hemos encontrado esa pregunta.</p>
+            <p data-i18n="faqp.empty.d">Prueba con otra palabra o escríbenos y te respondemos.</p>
+          </div>
+        </div>
+
+        <aside class="faqp-aside">
+          <div class="faqp-card glow">
+            <h2 data-i18n="faqp.help.t">¿No encuentras tu respuesta?</h2>
+            <p data-i18n="faqp.help.d">Escríbenos y te contestamos lo antes posible.</p>
+            <a class="btn btn--primary btn--sm" href="index.html#contacto" data-i18n="cta.talk">Hablar con el equipo</a>
+            <p class="faqp-card__mail"><a href="mailto:info@nomorelimitsgo.com">info@nomorelimitsgo.com</a></p>
+          </div>
+          <div class="faqp-card faqp-card--navy glow glow--dark">
+            <h2 data-i18n="faqp.gl.t">¿Quieres ser Group Leader?</h2>
+            <p data-i18n="faqp.gl.d">Rellena el formulario de inscripción y te escribimos para la entrevista.</p>
+            <a class="btn btn--green btn--sm" href="https://docs.google.com/forms/d/e/1FAIpQLSeph73UBQKLvDNhU95j0YoMAvCHswEzhnhDb6mKZEcBkbo5Ww/viewform" target="_blank" rel="noopener" data-i18n="gl.card.cta">Rellenar el formulario</a>
+            <p class="faqp-card__mail"><a href="mailto:leaders@nomorelimitsgo.com">leaders@nomorelimitsgo.com</a></p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__bottom">
+      <div>
+        <p>© <span id="year">2026</span> NoMore LIMITS · <span data-i18n="footer.rights">Todos los derechos reservados.</span></p>
+        <p class="footer__company" data-i18n="footer.company">Gestión educativa: Anfair Alianza Educativa, S.L. (en constitución) · División de Programas Internacionales</p>
+      </div>
+      <nav class="footer__legal" aria-label="Legal">
+        <a href="index.html" data-i18n="faqp.home">Inicio</a>
+        <button type="button" data-legal="legal-notice" data-i18n="footer.notice">Aviso legal</button>
+        <button type="button" data-legal="legal-privacy" data-i18n="footer.privacy">Privacidad</button>
+        <button type="button" data-legal="legal-cookies" data-i18n="footer.cookies">Cookies</button>
+        <a href="#top" data-i18n="footer.top">Volver arriba ↑</a>
+      </nav>
+    </div>
+  </footer>
+
+  <dialog class="legal" id="legal" aria-labelledby="legal-title">
+    <h2 id="legal-title" data-i18n="legal.title">Información legal</h2>
+    <p class="legal__note" data-i18n="legal.note">Textos provisionales: se completarán con los datos registrales cuando finalice la constitución de la sociedad.</p>
+    <section id="legal-notice">
+      <h3 data-i18n="footer.notice">Aviso legal</h3>
+      <p data-i18n="legal.p1">Titular: Anfair Alianza Educativa, S.L. (en constitución), con el nombre comercial NoMore LIMITS · English Immersion Programmes. Los datos registrales (CIF y Registro Mercantil) se publicarán cuando finalice la constitución.</p>
+    </section>
+    <section id="legal-privacy">
+      <h3 data-i18n="footer.privacy">Privacidad</h3>
+      <p data-i18n="legal.p3">Esta web no recoge ni guarda datos personales. Para cualquier consulta o para ejercer tus derechos de protección de datos, escribe a info@nomorelimitsgo.com.</p>
+    </section>
+    <section id="legal-cookies">
+      <h3 data-i18n="footer.cookies">Cookies</h3>
+      <p data-i18n="legal.p2">Esta web no usa cookies propias ni de análisis. Los textos usan la tipografía Montserrat de Google Fonts.</p>
+    </section>
+    <form method="dialog"><button class="btn btn--primary" data-i18n="legal.close">Cerrar</button></form>
+  </dialog>
+
+  <script src="i18n.js"></script>
+  <script src="main.js"></script>
+  <script src="faq.js"></script>
+</body>
+</html>
