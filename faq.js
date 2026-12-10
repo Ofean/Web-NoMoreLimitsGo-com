@@ -58,7 +58,7 @@
   // Language switch rewrites the texts: refresh the count after main.js has done it.
   $$("[data-lang]").forEach((b) => b.addEventListener("click", () => setTimeout(apply, 0)));
 
-  // Arriving at preguntas.html#group-leaders shows only that topic.
+  // Arriving at /preguntas#group-leaders shows only that topic.
   if (location.hash === "#group-leaders") {
     filter = "leaders";
     chips.forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.filter === filter)));
