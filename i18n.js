@@ -178,7 +178,7 @@ window.NML_I18N = {
     "contact.hours.v": "Monday to Friday, 9:30–14:00 and 16:00–19:00<br>Saturday, 10:00–13:00",
 
     "footer.ops": "Operations and coordination: Valencia, Spain",
-    "footer.company": "Educational management: Anfair Alianza Educativa, S.L. (in formation) · International Programmes Division",
+    "footer.company": "Educational management: ANFER Alianza Educativa, S.L. (in formation) · International Programmes Division",
     "footer.status": "Full corporate website coming soon · Academic operations and team recruitment active",
     "footer.top": "Back to top ↑",
     "footer.rights": "All rights reserved.",
@@ -198,7 +198,7 @@ window.NML_I18N = {
     "footer.cookies": "Cookies",
     "legal.title": "Legal information",
     "legal.note": "Provisional text: it will be completed with the company's registration details once incorporation is finished.",
-    "legal.p1": "Owner: Anfair Alianza Educativa, S.L. (in formation), trading as NoMore LIMITS · English Immersion Programmes. Registration details (tax ID and Companies Register) will be published once incorporation is complete.",
+    "legal.p1": "Owner: ANFER Alianza Educativa, S.L. (in formation), trading as NoMore LIMITS · English Immersion Programmes. Registration details (tax ID and Companies Register) will be published once incorporation is complete.",
     "legal.p2": "This website uses no own or analytics cookies. Text is set in the Montserrat typeface from Google Fonts.",
     "legal.p3": "This website does not collect or store personal data. For any question, or to exercise your data protection rights, write to info@nomorelimitsgo.com.",
     "legal.close": "Close"
